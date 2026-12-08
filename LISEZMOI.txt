@@ -1,0 +1,7 @@
+Starter J5 — Approfondissement « Audit Lighthouse et publication »
+Module M01, J5 · Jour 5 du programme — ISET Ksar Hellal
+
+Ce portfolio contient quatre défauts d'accessibilité et de référencement, comme un vrai
+projet avant audit. Publiez-le sur GitHub Pages, lancez Lighthouse (F12 > Lighthouse) sur
+l'adresse publiée, puis corrigez jusqu'à obtenir au moins 90 en Accessibilité et en SEO.
+Le corrigé formateur liste les quatre défauts.
